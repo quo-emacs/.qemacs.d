@@ -154,6 +154,16 @@
   :config
   (add-to-list 'run-command-recipes 'run-command-recipe-make)
   ) ;; end use-package run-command-recipe-make
+
+;;
+;; cmake-mode
+;;
+
+(use-package cmake-mode
+  :demand t
+  :diminish ""
+  ) ;; end use-package cmake-mode
+
 ;;
 ;; commentary
 ;;
